@@ -26,3 +26,17 @@ at startup (not localhost, or the QR code will not work on the other phone).
 
 ## Next
 Tap or bump to connect.
+
+## Documentation
+- [Overview](docs/OVERVIEW.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Protocol](docs/PROTOCOL.md)
+- [Configuration](docs/CONFIGURATION.md)
+- [Troubleshooting](docs/TROUBLESHOOTING.md)
+- [Testing](docs/TESTING.md)
+- [Deployment](docs/DEPLOYMENT.md)
+- [Security](SECURITY.md)
+- [Privacy](PRIVACY.md)
+- [Roadmap](ROADMAP.md)
+- [Contributing](CONTRIBUTING.md)
+- [Changelog](CHANGELOG.md)
