@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+  <title>QuickChat</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <p id="notice" role="status" hidden></p>
+
+    <section id="start">
+      <h1>QuickChat</h1>
+      <p>Talk now. No accounts, no contacts, no history.</p>
+      <form id="start-form">
+        <label>Your language <select id="lang"></select></label>
+        <label>Nickname (optional) <input id="name" maxlength="24" autocomplete="off"></label>
+        <button id="start-btn">Start a chat</button>
+      </form>
+    </section>
+
+    <section id="waiting" hidden>
+      <p>Waiting for the other person to accept…</p>
+      <button class="leave quiet">Cancel</button>
+    </section>
+
+    <section id="chat" hidden>
+      <header>
+        <span id="people"></span>
+        <button id="invite-btn" class="quiet" hidden>Invite</button>
+        <button class="leave quiet">Leave</button>
+      </header>
+      <div id="invite" hidden>
+        <img id="qr" alt="QR code to join this chat">
+        <p>Scan with the phone camera to join</p>
+        <input id="link" readonly aria-label="Chat link">
+      </div>
+      <div id="requests"></div>
+      <ol id="messages" aria-live="polite"></ol>
+      <p id="hint"></p>
+      <form id="send-form">
+        <input id="text" maxlength="500" placeholder="Message" autocomplete="off" aria-label="Message">
+        <button>Send</button>
+      </form>
+    </section>
+  </main>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
